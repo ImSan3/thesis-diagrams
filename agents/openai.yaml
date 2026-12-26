@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文黑白插图重绘"
+  short_description: "重绘论文结构图、流程图和E-R图，原图放入批注，另存Word"
+  default_prompt: "使用$thesis-diagrams处理这篇论文，重绘黑白插图，把原图放入批注并另存Word。"
