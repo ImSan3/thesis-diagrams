@@ -2,6 +2,94 @@
 
 这是一个供Codex使用的论文插图重绘技能。它根据Word论文的图题、原图和正文梳理业务关系，用draw.io重新绘制黑白插图，将新图放回正文，并把原图嵌入对应的Word批注。
 
+## 改图前后对比
+
+两篇论文共11组插图。左侧是Word原图，右侧是根据论文正文重绘的黑白图。点击图片可查看大图。
+
+### 商超智能库存管理系统
+
+原图列出了数据表和字段。重绘图用矩形表示实体、菱形表示关系，并标出一对多关系。沿着“销售订单—订单明细—订单批次”，可以追溯每笔销售对应的库存批次。
+
+#### 图4.3 系统核心数据E-R图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/inventory-4-3-before.png"><img src="docs/examples/inventory-4-3-before.png" width="420" alt="商超智能库存管理系统图4.3 系统核心数据E-R图，原图"></a> | <a href="docs/examples/inventory-4-3-after.png"><img src="docs/examples/inventory-4-3-after.png" width="420" alt="商超智能库存管理系统图4.3 系统核心数据E-R图，重绘图"></a> |
+
+### 哈尔滨冰雪大世界智慧运营管理系统
+
+重绘图把游客端功能分成五组，模块名称横排，具体功能竖排。购票、入园预约和出示电子票都能在“票务与入园”下找到。
+
+#### 图3.1 游客端功能结构图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/park-3-1-before.png"><img src="docs/examples/park-3-1-before.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图3.1 游客端功能结构图，原图"></a> | <a href="docs/examples/park-3-1-after.png"><img src="docs/examples/park-3-1-after.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图3.1 游客端功能结构图，重绘图"></a> |
+
+<details>
+<summary>商超智能库存管理系统 · 展开其余4组对比图</summary>
+
+#### 图3.1 系统核心业务流程图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/inventory-3-1-before.png"><img src="docs/examples/inventory-3-1-before.png" width="420" alt="商超智能库存管理系统图3.1 系统核心业务流程图，原图"></a> | <a href="docs/examples/inventory-3-1-after.png"><img src="docs/examples/inventory-3-1-after.png" width="420" alt="商超智能库存管理系统图3.1 系统核心业务流程图，重绘图"></a> |
+
+#### 图4.1 系统总体架构图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/inventory-4-1-before.png"><img src="docs/examples/inventory-4-1-before.png" width="420" alt="商超智能库存管理系统图4.1 系统总体架构图，原图"></a> | <a href="docs/examples/inventory-4-1-after.png"><img src="docs/examples/inventory-4-1-after.png" width="420" alt="商超智能库存管理系统图4.1 系统总体架构图，重绘图"></a> |
+
+#### 图4.2 系统功能结构图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/inventory-4-2-before.png"><img src="docs/examples/inventory-4-2-before.png" width="420" alt="商超智能库存管理系统图4.2 系统功能结构图，原图"></a> | <a href="docs/examples/inventory-4-2-after.png"><img src="docs/examples/inventory-4-2-after.png" width="420" alt="商超智能库存管理系统图4.2 系统功能结构图，重绘图"></a> |
+
+#### 图4.4 销量预测与补货建议计算流程图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/inventory-4-4-before.png"><img src="docs/examples/inventory-4-4-before.png" width="420" alt="商超智能库存管理系统图4.4 销量预测与补货建议计算流程图，原图"></a> | <a href="docs/examples/inventory-4-4-after.png"><img src="docs/examples/inventory-4-4-after.png" width="420" alt="商超智能库存管理系统图4.4 销量预测与补货建议计算流程图，重绘图"></a> |
+
+</details>
+
+<details>
+<summary>哈尔滨冰雪大世界智慧运营管理系统 · 展开其余5组对比图</summary>
+
+#### 图3.2 运营管理后台功能结构图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/park-3-2-before.png"><img src="docs/examples/park-3-2-before.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图3.2 运营管理后台功能结构图，原图"></a> | <a href="docs/examples/park-3-2-after.png"><img src="docs/examples/park-3-2-after.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图3.2 运营管理后台功能结构图，重绘图"></a> |
+
+#### 图3.3 系统用例图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/park-3-3-before.png"><img src="docs/examples/park-3-3-before.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图3.3 系统用例图，原图"></a> | <a href="docs/examples/park-3-3-after.png"><img src="docs/examples/park-3-3-after.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图3.3 系统用例图，重绘图"></a> |
+
+#### 图4.1 系统总体架构图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/park-4-1-before.png"><img src="docs/examples/park-4-1-before.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图4.1 系统总体架构图，原图"></a> | <a href="docs/examples/park-4-1-after.png"><img src="docs/examples/park-4-1-after.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图4.1 系统总体架构图，重绘图"></a> |
+
+#### 图4.2 门票购买与入园核销业务流程图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/park-4-2-before.png"><img src="docs/examples/park-4-2-before.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图4.2 门票购买与入园核销业务流程图，原图"></a> | <a href="docs/examples/park-4-2-after.png"><img src="docs/examples/park-4-2-after.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图4.2 门票购买与入园核销业务流程图，重绘图"></a> |
+
+#### 图4.3 系统核心业务E-R图
+
+| 改图前 | 改图后 |
+| :---: | :---: |
+| <a href="docs/examples/park-4-3-before.png"><img src="docs/examples/park-4-3-before.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图4.3 系统核心业务E-R图，原图"></a> | <a href="docs/examples/park-4-3-after.png"><img src="docs/examples/park-4-3-after.png" width="420" alt="哈尔滨冰雪大世界智慧运营管理系统图4.3 系统核心业务E-R图，重绘图"></a> |
+
+</details>
+
 ## 安装
 
 将仓库放入Codex的个人技能目录。在macOS或Linux终端运行以下命令。
